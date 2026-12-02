@@ -1,5 +1,5 @@
 
-package lab2;
+package lab10;
 import javax.swing.*;
 import java.awt.*;
 
